@@ -1,0 +1,5 @@
+[
+  {"day": "Monday", "time": "10:00", "task": "Call the bank"},
+  {"day": "Monday", "time": "14:30", "task": "Send Sara the invoice"},
+  {"day": "Tuesday", "time": "09:00", "task": "Dentist"}
+]
