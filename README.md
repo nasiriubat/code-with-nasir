@@ -27,4 +27,4 @@ python3 report_after.py
 
 To see the last one, change `5` to `"five"` in `settings.json` and run both scripts.
 
-Orders and exchange rates are invented. The numbers in the video are from our own computer, so yours will be different. diskcache stores Python objects, so keep its folder where only you can write.
+Orders and exchange rates are invented. The numbers in the video are from our own computer, so yours will be different. Trying again makes a crash rare, not impossible: if the service fails five times in a row, `report_after.py` still stops. diskcache stores Python objects, so keep its folder where only you can write.
