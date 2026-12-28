@@ -26,8 +26,8 @@ Add a node called `translate` that puts the finished post into your own language
 
 ```python
 def translate(state):
-    ask = f"Translate into Finnish. Only the translation: {state['post']}"
+    ask = f"Translate into Spanish. Only the translation: {state['post']}"
     return {"post": ai.invoke(ask).content.strip()}
 ```
 
-Add it with `graph.add_node("translate", translate)`, let `after_me` return `"translate"` instead of `END`, put `"translate"` in the list of that arrow, and finish with `graph.add_edge("translate", END)`. In `approve.py`, import `ai` from `app`.
+A small model makes mistakes in many languages, so check the text or connect a bigger model. Add it with `graph.add_node("translate", translate)`, let `after_me` return `"translate"` instead of `END`, put `"translate"` in the list of that arrow, and finish with `graph.add_edge("translate", END)`. In `approve.py`, import `ai` from `app`.
