@@ -11,9 +11,11 @@ class State(TypedDict):
     tries: int
 
 def write(state):
-    ask = f"Write one short post about: {state['topic']}. No emojis."
+    ask = "Write one short post about: "
+    ask += state["topic"] + ". No emojis."
     if state["note"]:
-        ask = f"Rewrite this in one sentence. {state['note']}: {state['post']}"
+        ask = "Rewrite this in one sentence. "
+        ask += state["note"] + ": " + state["post"]
     post = ai.invoke(ask).content.strip()
     print("write:", post)
     return {"post": post, "tries": state["tries"] + 1}
@@ -34,7 +36,8 @@ graph.add_node("write", write)
 graph.add_node("check", check)
 graph.add_edge(START, "write")
 graph.add_edge("write", "check")
-graph.add_conditional_edges("check", route, ["write", END])
+graph.add_conditional_edges("check", route,
+                            ["write", END])
 app = graph.compile()
 
 if __name__ == "__main__":

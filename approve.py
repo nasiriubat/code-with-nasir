@@ -5,7 +5,9 @@ from app import START, END, State, StateGraph, check, write
 
 def ask_me(state):
     answer = interrupt("Publish this? " + state["post"])
-    return {"note": "" if answer == "yes" else answer, "tries": 0}
+    if answer == "yes":
+        return {"note": ""}
+    return {"note": answer, "tries": 0}
 
 def after_check(state):
     if state["note"] and state["tries"] < 5:
@@ -21,8 +23,10 @@ graph.add_node("check", check)
 graph.add_node("ask_me", ask_me)
 graph.add_edge(START, "write")
 graph.add_edge("write", "check")
-graph.add_conditional_edges("check", after_check, ["write", "ask_me"])
-graph.add_conditional_edges("ask_me", after_me, ["write", END])
+graph.add_conditional_edges("check", after_check,
+                            ["write", "ask_me"])
+graph.add_conditional_edges("ask_me", after_me,
+                            ["write", END])
 
 with SqliteSaver.from_conn_string("memory.db") as memory:
     app = graph.compile(checkpointer=memory)
