@@ -1,0 +1,10 @@
+{
+  "name": "typescript-for-beginners",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
