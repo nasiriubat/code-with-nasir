@@ -1,0 +1,6 @@
+body { margin: 0; font-family: sans-serif; background: #f3f5fb; color: #1b2440; }
+main, body > h1 { max-width: 420px; margin: 40px auto; padding: 28px 32px; background: white; border-radius: 18px; }
+h1 { font-size: 40px; margin: 0 0 14px; }
+p { font-size: 24px; margin: 12px 0; }
+a { color: #2f5bea; }
+button { font-size: 22px; padding: 12px 24px; border: 0; border-radius: 12px; background: #2f5bea; color: white; }
