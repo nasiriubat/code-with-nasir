@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "How long is this?",
+  "version": "1.0",
+  "action": { "default_popup": "popup.html" }
+}

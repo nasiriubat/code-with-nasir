@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "How long is this?",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting"],
+  "icons": { "128": "icon.png" },
+  "action": { "default_popup": "popup.html" }
+}
