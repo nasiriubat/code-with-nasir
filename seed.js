@@ -1,0 +1,6 @@
+const { DatabaseSync } = require("node:sqlite")
+const db = new DatabaseSync("notes.db")
+db.exec("DROP TABLE IF EXISTS notes; CREATE TABLE notes (id INTEGER PRIMARY KEY, owner TEXT, text TEXT)")
+const add = db.prepare("INSERT INTO notes (owner, text) VALUES (?, ?)")
+add.run("anna", "Buy milk")
+add.run("ben", "My door code is 4711")

@@ -1,0 +1,4 @@
+body { margin: 0; font-family: sans-serif; background: #f3f0e6; color: #22333a; }
+header { background: #1f5f58; color: white; padding: 26px 44px; font-size: 38px; font-weight: 700; }
+#who { float: right; background: #d8fb72; color: #17302c; border-radius: 40px; padding: 4px 30px; text-transform: capitalize; }
+main { margin: 90px auto; width: 900px; background: white; border-radius: 24px; padding: 90px 60px; font-size: 72px; font-weight: 700; text-align: center; box-shadow: 0 10px 40px #0002; }
