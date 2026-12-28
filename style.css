@@ -1,0 +1,4 @@
+body { font-family: sans-serif; text-align: center; background: #fff7ec; padding-top: 60px; }
+h1 { font-size: 44px; color: #2b3a42; }
+#answer { font-size: 56px; font-weight: bold; color: #c9503f; }
+button { font-size: 28px; padding: 14px 34px; border: 0; border-radius: 14px; background: #2f8f5b; color: white; }
