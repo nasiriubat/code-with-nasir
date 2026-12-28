@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Split the bill</title>
+<style>*{box-sizing:border-box}body{margin:0;font:18px system-ui,sans-serif;background:#eef4f2;color:#1d2b33;display:grid;place-items:center;min-height:100vh}main{width:min(420px,94vw);background:#fff;border-radius:20px;padding:28px;box-shadow:0 12px 40px #1d2b3322}h1{margin:0 0 18px;font-size:30px}label{display:block;margin:14px 0 6px;font-weight:600}input{width:100%;font-size:24px;padding:12px 14px;border:2px solid #c9d8d4;border-radius:12px}button{width:100%;margin-top:20px;padding:15px;font-size:20px;font-weight:700;color:#fff;background:#1f8a70;border:0;border-radius:12px}#out{margin-top:20px;font-size:22px}#out p{margin:0;padding:10px 0;border-bottom:1px solid #dfe8e5;display:flex;justify-content:space-between}#out p:last-child{font-weight:700;border:0}.bad{color:#b3362a;font-weight:600}</style></head>
+<body><main><h1>Split the bill</h1>
+<label for="bill">Bill</label><input id="bill" type="number" value="">
+<label for="people">People</label><input id="people" type="number" value="">
+<label for="tip">Tip in percent</label><input id="tip" type="number" value="10">
+<button id="go">Split it</button><div id="out"></div></main>
+<script src="../split.js"></script>
+<script src="tip.js"></script>
+<script>
+document.querySelector("#go").addEventListener("click", () => {
+  const bill = Number(document.querySelector("#bill").value)
+  const people = Number(document.querySelector("#people").value)
+  const tip = Number(document.querySelector("#tip").value)
+  const out = document.querySelector("#out")
+  out.innerHTML = ""
+  const line = (a, b, c) => { const p = document.createElement("p"); if (c) p.className = c; p.append(a); if (b) { const s = document.createElement("span"); s.append(b); p.append(s) } out.append(p) }
+  try {
+    const shares = splitBill(addTip(bill, tip), people)
+    shares.forEach((s, i) => line(`Person ${i + 1}`, `$${s.toFixed(2)}`))
+    line("Total", `$${(shares.reduce((a, b) => a + Math.round(b * 100), 0) / 100).toFixed(2)}`)
+  } catch (e) { line(e.message, "", "bad") }
+})
+</script></body></html>
