@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Split the bill</title>
+  <style>
+    body { font: 20px system-ui, sans-serif; background: #f3f6f4; color: #14201b; display: grid; place-items: center; min-height: 100vh; margin: 0; }
+    main { background: #fff; padding: 32px; border-radius: 20px; width: 340px; box-shadow: 0 12px 40px #0002; }
+    h1 { margin: 0 0 20px; font-size: 30px; }
+    label { display: block; margin: 14px 0; }
+    input { width: 100%; box-sizing: border-box; font: inherit; padding: 10px 12px; margin-top: 6px; border: 2px solid #cfdad4; border-radius: 10px; }
+    output { display: block; margin-top: 22px; font-size: 44px; font-weight: 700; color: #0c7a4f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Split the bill</h1>
+    <label>Bill <input id="bill" type="number" value="100"></label>
+    <label>Tip % <input id="tip" type="number" value="0"></label>
+    <label>People <input id="people" type="number" value="4"></label>
+    Each person pays
+    <output id="each"></output>
+    <small id="note"></small>
+  </main>
+  <script>
+    const $ = id => document.getElementById(id);
+
+    function update() {
+      const bill = Math.round($('bill').value * 100);
+      const cents = Math.round(bill * (100 + Number($('tip').value)) / 100);
+      const people = Math.max(1, Math.floor($('people').value));
+      const each = Math.floor(cents / people);
+      const extra = cents % people;
+      $('each').textContent = '€' + (each / 100).toFixed(2);
+      $('note').textContent = extra ? `One cent more: ${extra} of ${people}` : '';
+    }
+
+    document.addEventListener('input', update);
+    update();
+  </script>
+</body>
+</html>
