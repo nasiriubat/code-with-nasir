@@ -1,0 +1,9 @@
+{
+  "name": "coffee-shop",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-reporter=spec test/cart.test.js",
+    "check": "python3 .claude/skills/webapp-testing/scripts/with_server.py --server 'node server.js' --port 4173 -- python3 checks/pay.py"
+  }
+}
