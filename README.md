@@ -11,7 +11,7 @@ You need [Claude Code](https://code.claude.com/docs/en/setup) and Node.js 22 or 
 Open Claude Code in this folder and type:
 
 ```text
-Use the log-reader agent to check server.log. Why did the checkout fail?
+@agent-log-reader find the ERROR line in server.log. Why did the shop checkout fail?
 /context
 ```
 
