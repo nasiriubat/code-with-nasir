@@ -1,0 +1,1 @@
+{ "name": "bike-shop", "type": "module", "scripts": { "test": "node --test" } }
