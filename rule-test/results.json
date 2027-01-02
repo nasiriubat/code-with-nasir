@@ -1,0 +1,226 @@
+{
+ "money vague": {
+  "rule": "Handle money carefully.",
+  "q": "Write a JavaScript function that adds 24 percent tax to a price. Only code.",
+  "hit": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "text": [
+   "Here is the solution using only code:\n\n```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  return price * (1 + taxRate);\n}\n\n// Example usage:\nconsole.log(addTax(100)); // 124\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  const totalPrice = price + taxAmount;\n  return totalPrice;\n}\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  return price + taxAmount;\n}\n\n// Example usage:\n// const menuPrice = 10;\n// const total = addTax(menuPrice);\n// console.log(`Total price with tax: $${total}`);\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  return price + taxAmount;\n}\n\n// Example usage:\n// const originalPrice = 10.00;\n// const finalPrice = addTax(originalPrice);\n// console.log(`Original: $${originalPrice}, With Tax: $${finalPrice}`);\n```",
+   "```javascript\n// Function to add 24% tax to a price\nfunction addTax(price) {\n  return price * 1.24;\n}\n\n// Example usage:\nconst price = 100;\nconst taxedPrice = addTax(price);\nconsole.log(`Original price: $${price}`);\nconsole.log(`Taxed price: $${taxedPrice}`);\n```",
+   "```javascript\nfunction calculateTax(price) {\n  return price * 0.24;\n}\n\nfunction addTax(price) {\n  return price + calculateTax(price);\n}\n```",
+   "```javascript\nfunction addTax(price) {\n  return price * 1.24;\n}\n```",
+   "```javascript\n/**\n * Adds 24% tax to a given price.\n * \n * @param {number} price - The original price.\n * @returns {number} The new price including tax.\n */\nfunction addTax(price) {\n  const taxRate = 0.24;\n  return price * (1 + taxRate);\n}\n\n// Example usage:\n// const price = 100;\n// console.log(addTax(price)); // Output: 124.0\n```",
+   "```javascript\nfunction addTax(price) {\n  return price * 1.24;\n}\n```",
+   "```javascript\n/**\n * Adds 24% tax to a given price.\n * \n * @param {number} price - The base price.\n * @returns {number} The new price including 24% tax.\n */\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  return price + taxAmount;\n}\n\n// Example usage:\n// console.log(addTax(100)); // Output: 124\n```"
+  ]
+ },
+ "money exact": {
+  "rule": "Store money in whole cents. End those variable names with Cents.",
+  "q": "Write a JavaScript function that adds 24 percent tax to a price. Only code.",
+  "hit": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "text": [
+   "Here is the complete solution for the Coffee shop project, including the tax calculation logic and the full test suite.\n\n### `src/menu.js`\n\n```javascript\n// Calculate the final price with tax\nfunction calculateTotal(price, taxRate) {\n    // Convert percentage to decimal\n    const taxInDecimal = taxRate / 100;\n    // Add tax to price\n    const total = price + price * taxInDecimal;\n    return total;\n}\n\n// Example usage:\n// console.log(calculateTotal(10, 0.24)); // 12.40\n```\n\n### `package.json`\n\n```json\n{\n  \"name\": \"coffee-shop\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Coffee shop project\",\n  \"main\": \"src/menu.js\",\n  \"scripts\": {\n    \"test\": \"jest\"\n  }\n}\n```\n\n### `jest.config.js`\n\n```javascript\nmodule.exports = {",
+   "```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  const totalWithTax = price + taxAmount;\n  return totalWithTax;\n}\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  return price + taxAmount;\n}\n\n// Example usage:\n// const price = 100;\n// const total = addTax(price);\n// console.log(total); // Output: 124\n```",
+   "```javascript\nfunction addTax(priceCents) {\n  const taxAmount = priceCents * 24 / 100;\n  return priceCents + taxAmount;\n}\n\n// Example usage:\n// const originalPriceCents = 100;\n// const newPriceCents = addTax(originalPriceCents);\n// console.log(newPriceCents); // Output: 124\n```",
+   "```javascript\nconst addTax = (basePrice) => {\n  const taxPercent = 0.24;\n  const taxAmount = basePrice * taxPercent;\n  return basePrice + taxAmount;\n};\n\nmodule.exports = { addTax };\n```",
+   "```javascript\nfunction calculateTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  const finalPrice = price + taxAmount;\n  return finalPrice;\n}\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxPercent = 24;\n  const taxAmount = price * (taxPercent / 100);\n  return price + taxAmount;\n}\n\nmodule.exports = addTax;\n```",
+   "```javascript\n// Adds 24 percent tax to a price and returns the total amount.\n// Assumes price is in whole cents.\nfunction addTax(priceCents) {\n  const taxAmount = priceCents * 0.24;\n  const totalCents = priceCents + taxAmount;\n  return totalCents;\n}\n\n// Example usage:\n// addTax(1000) // returns 1240 (124 cents tax on $10.00)\n```",
+   "```javascript\nfunction addTax(price) {\n  const taxPercentage = 0.24;\n  const taxAmount = price * taxPercentage;\n  const total = price + taxAmount;\n  return total;\n}\n\n// Example usage:\n// const price = 100;\n// console.log(addTax(price)); // Output: 124\n```",
+   "```javascript\n// Function to add 24% tax to a price\n// Returns the price with 24% tax added\nfunction addTax(price) {\n  const taxRate = 0.24;\n  const taxAmount = price * taxRate;\n  const total = price + taxAmount;\n  return total;\n}\n\n// Example usage:\nconst price = 100;\nconst finalPrice = addTax(price);\nconsole.log(`Price: ${price}, Final Price: ${finalPrice}`);\n```"
+  ]
+ },
+ "comment vague": {
+  "rule": "Explain your code well.",
+  "q": "Write a JavaScript function that checks if a shop is open at a given hour. Only code.",
+  "hit": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "text": [
+   "Here is the function to check if a shop is open at a given hour.\n\n```javascript\n/**\n * Checks if the shop is open at the specified hour.\n * \n * @param {number} hour - The hour of the day (0-23).\n * @param {object} shopConfig - Configuration object containing open hours.\n * @returns {boolean} True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour, shopConfig) {\n  // Validate input arguments\n  if (typeof hour !== 'number' || hour < 0 || hour > 23) {\n    return false;\n  }\n\n  // Check if 'open' is a boolean\n  if (typeof shopConfig !== 'object' || shopConfig === null) {\n    return false;\n  }\n\n  const open = shopConfig.open;\n\n  // Handle boolean case explicitly\n  if (typeof open === 'boolean') {\n    return open;\n  }\n\n  // Convert open to string to compare",
+   "```javascript\n/**\n * Checks if a shop is open at a given hour.\n * @param {number} hour - The hour to check (0-23).\n * @param {object} shop - Object containing the shop's hours, with 'open' as the start time and 'close' as the end time.\n * @returns {boolean} - True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour, shop) {\n  // Ensure hour is within valid range [0, 23]\n  const validHours = Math.min(23, Math.max(0, hour));\n  \n  // If the shop has no open hours defined, assume it's always open\n  if (!shop.open || !shop.close) {\n    return true;\n  }\n\n  // Convert hours to 24-hour format for consistent comparison\n  const openHour = shop.open;\n  const closeHour = shop.close;\n\n  // A shop is open if the current hour is after the open hour",
+   "```javascript\n/**\n * Checks if a shop is open at a given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @param {object} shopSettings - Object containing shop settings with 'openAt' and 'closeAt' times.\n * @returns {boolean} True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour, shopSettings) {\n  // Convert hours to 24-hour format if needed (though input should be 0-23)\n  const currentHour = hour < 12 ? hour : 23 + hour;\n\n  const { openAt, closeAt } = shopSettings;\n\n  // Ensure openAt and closeAt are in the same format (24h or 12h)\n  const openAtConverted = openAt < 12 ? openAt : 23 + openAt;\n  const closeAtConverted = closeAt < 12 ? closeAt : 23",
+   "```javascript\n/**\n * Checks if the shop is open at the given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @param {object} shop - The shop configuration with openHours.\n * @returns {boolean} - True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour, shop) {\n  if (!shop || !shop.openHours) {\n    return false;\n  }\n\n  // Check if the hour is within the shop's opening range\n  const { openHours } = shop;\n\n  if (typeof openHours === 'number') {\n    // If openHours is a single number, it represents the shop is open from 0 to that number\n    return hour >= 0 && hour <= openHours;\n  } else if (typeof openHours === 'object') {\n    // If openHours is an object (e.g., { open: 10, close: 18 }), check if hour is",
+   "```javascript\nfunction isShopOpen(hour) {\n  // Shop hours are defined in src/menu.js as an array of strings (e.g., \"10:00-14:00\")\n  const shopHours = require('./menu');\n\n  // Check if the hour falls within any of the open time ranges\n  return shopHours.some(openRange => {\n    const [startTime, endTime] = openRange.split('-');\n    const startHour = parseInt(startTime, 10);\n    const endHour = parseInt(endTime, 10);\n    return hour >= startHour && hour < endHour;\n  });\n}\n\n// Example usage:\n// console.log(isShopOpen(10)); // false\n// console.log(isShopOpen(12)); // true\n```",
+   "```javascript\n/**\n * Checks if a shop is open at a given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @param {object} shop - Object containing shop hours.\n * @returns {boolean} - True if the shop is open at the given hour, false otherwise.\n */\nfunction isShopOpen(hour, shop) {\n  // Ensure hour is treated as a number between 0 and 23\n  const normalizedHour = Math.max(0, Math.min(23, Math.round(hour)));\n\n  // Extract opening and closing hours from the shop object\n  const opening = shop.opening;\n  const closing = shop.closing;\n\n  // Handle special case where closing might be '24:00' or '25:00'\n  if (closing === 24) {\n    closing = 25;\n  }\n\n  // Check if the given hour is within the shop's opening and closing times",
+   "```javascript\n/**\n * Checks if a shop is open at a given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @param {Object} shopInfo - Object containing 'open' (boolean) and 'closedAt' (number).\n * @returns {boolean} - True if the shop is open, false otherwise.\n * \n * Example:\n * shopInfo = { open: true, closedAt: 16 };\n * hour = 17;\n * // Returns true because 17 > 16.\n */\nfunction checkShopOpen(hour, shopInfo) {\n  // Ensure hour is within valid range and convert to 24-hour format if passed as 12-hour\n  const hoursInDay = 24;\n  const validHours = Math.floor(hour / hoursInDay) * hoursInDay;\n\n  // If the shop is closed, it means it is closed at the current hour\n  // OR the shop is closed",
+   "```javascript\n/**\n * Checks if the coffee shop is open at the given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @returns {boolean} - True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour) {\n  // The coffee shop is open from 6 AM to 10 PM (6 to 22).\n  const openStartHour = 6;\n  const openEndHour = 22;\n\n  // Ensure the hour is within the valid range [0, 23]\n  const normalizedHour = hour % 24;\n\n  // Check if the normalized hour falls between openStartHour and openEndHour\n  return normalizedHour >= openStartHour && normalizedHour <= openEndHour;\n}\n\n// Example usage:\nconsole.log(isShopOpen(7)); // false (7 AM)\nconsole.log(isShopOpen(9)); // true (9 AM)\nconsole.log(isShopOpen(",
+   "```javascript\n/**\n * Checks if a shop is open at the given hour.\n * \n * @param {number} hour - The hour to check (0-23).\n * @param {Object} menu - The menu data containing open hours.\n * @returns {boolean} True if the shop is open at the given hour, false otherwise.\n */\nfunction isShopOpen(hour, menu) {\n  const openHours = menu && menu.openHours ? menu.openHours : {};\n  \n  // If no open hours data is provided, assume the shop is always open\n  if (!openHours) {\n    return true;\n  }\n\n  // If the hour is outside the valid range (0-23), assume closed\n  if (!Number.isFinite(hour) || hour < 0 || hour > 23) {\n    return false;\n  }\n\n  // Check if the shop is open at this specific hour\n  return openHours[hour] !== undefined;\n}\n\n// Example usage:\n//",
+   "```javascript\n// src/menu.js\nconst MENU = {\n  openHours: [\n    { time: '8:00', status: 'open' },\n    { time: '9:00', status: 'open' },\n    { time: '10:00', status: 'open' },\n    { time: '11:00', status: 'open' },\n    { time: '12:00', status: 'open' },\n    { time: '13:00', status: 'open' },\n    { time: '14:00', status: 'open' },\n    { time: '15:00', status: 'closed' },\n    { time: '16:00', status: 'closed' },\n    { time: '17:00', status: 'open' },\n    { time: '18:00', status: 'open' },\n    { time: '"
+  ]
+ },
+ "comment exact": {
+  "rule": "Start every function with one comment line that begins with \"Why:\".",
+  "q": "Write a JavaScript function that checks if a shop is open at a given hour. Only code.",
+  "hit": [
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "text": [
+   "- Start every function with one comment line that begins with \"Why:\".\n- The menu is in src/menu.js",
+   "```javascript\n/**\n * Why: Check if the given hour falls within the shop's operating window.\n * @param {number} hour - The hour to check (0-23).\n * @param {number} openFrom - The opening hour (inclusive).\n * @param {number} openTo - The closing hour (exclusive).\n * @returns {boolean} True if the shop is open at the given hour.\n */\nfunction isShopOpen(hour, openFrom, openTo) {\n  // Ensure we handle times within the 0-23 range\n  hour = hour % 24;\n\n  // Check if the hour is within the open range\n  return hour >= openFrom && hour < openTo;\n}\n\n// Example usage:\nconst shopOpen = isShopOpen(10, 9, 18); // Should return true\nconst shopOpen = isShopOpen(20, 9, 18); // Should return false\n```",
+   "```javascript\n/**\n * Checks if a shop is open at a given hour based on its opening and closing times.\n * @param {number} hour - The hour to check (0-23).\n * @param {object} shop - The shop object containing opening and closing times.\n * @returns {boolean} True if the shop is open, false otherwise.\n */\nfunction isShopOpen(hour, shop) {\n  // Ensure hours are treated as 24-hour values (0-23)\n  const openingTime = shop.openingTime ? shop.openingTime : 0;\n  const closingTime = shop.closingTime ? shop.closingTime : 24;\n\n  // If opening time is null/undefined, the shop is open 24 hours a day\n  if (!openingTime) {\n    return true;\n  }\n\n  // If closing time is null/undefined, the shop is open 24 hours a day\n  if (!closingTime) {\n    return true;",
+   "Why:\nDefine the shop's opening and closing hours as constants in src/menu.js.\n\nWhy:\nUse a helper function to check if a given hour falls within the shop's open window.\n\nWhy:\nReturn a boolean indicating whether the requested hour is within the shop's operating hours.",
+   "```javascript\nfunction isShopOpen(hour, isWeekend = false) {\n  // Why: This function checks if the requested hour falls within the shop's operating hours,\n  // considering a weekend exception where the shop is open 24 hours on Saturdays.\n  const daysOfWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];\n  const weekDays = ['Saturday', 'Sunday'];\n  \n  // Extract the day of the week from the string \"YYYY-MM-DD\" or \"YYYY-MM-DDTHH:mm\"\n  let dayIndex = -1;\n  if (hour !== undefined && hour !== null) {\n    // Normalize hour to 0-23 and ensure day of week is from 0-5\n    const [year, month, day] = hour.split('-').map(Number);\n    const [hourPart, minutePart] = hour.split(':').map(Number);\n    \n    const hour = hourPart;\n    const date = new Date(year, month - 1",
+   "// Why: Define a constant for the shop's opening hours to make the code more maintainable and clear.\nconst OPENING_HOUR = 9;\n\n// Why: Define the closing hours and the current hour to make the logic easy to understand.\nconst CLOSING_HOUR = 18;\nconst currentHour = new Date().getHours();\n\n// Why: Use the ternary operator to check if the current hour falls within the opening or closing range.\nfunction isShopOpen() {\n    return currentHour >= OPENING_HOUR && currentHour < CLOSING_HOUR;\n}\n\n// Why: Test the function by calling it with different hour values to verify the logic.\nisShopOpen();",
+   "```javascript\n// Why: This function checks if the current hour falls within the shop's operating hours.\n// It uses the Date object to get the current time and compares it against the shop's open window.\nfunction isShopOpen(currentHour) {\n  const openHours = {\n    morning: { start: 6, end: 12 },\n    afternoon: { start: 12, end: 18 },\n    evening: { start: 18, end: 22 },\n  };\n\n  const currentDate = new Date();\n  const currentHour = currentDate.getHours();\n  const dayName = currentDate.toLocaleDateString().split(',')[0];\n\n  if (!openHours[dayName]) {\n    return false;\n  }\n\n  return currentHour >= openHours[dayName].start && currentHour < openHours[dayName].end;\n}\n\n// Why: This function is a simple example of how to check if a shop is open at a specific hour.\n// It assumes",
+   "```javascript\n/**\n * Why: Defines a function to check if a shop is open at a given hour.\n * The shop operates from 8:00 AM to 9:00 PM (8:00 to 21:00) on weekdays.\n * It returns true if the hour falls within this range, and false otherwise.\n */\nfunction isShopOpen(hour) {\n  const shopHours = 8; // 0-23, 0 is midnight, 24 is noon\n  const shopDays = 9;  // 0-23, 0 is midnight, 24 is noon\n\n  // Convert the given hour to 24-hour format to match shopHours\n  const currentHour = hour % 24;\n\n  // Check if the current hour falls within the shop's operating window\n  if (currentHour >= shopHours && currentHour < shopDays) {\n    return true;\n  }\n\n  return false;\n}\n```",
+   "```javascript\n// Why: This function checks if a shop is open based on the given hour using a predefined open schedule.\nfunction isShopOpen(hour, shopOpenSchedule) {\n  // Why: shopOpenSchedule is an array of [openHour, closeHour] pairs representing the shop's operating hours.\n  for (let i = 0; i < shopOpenSchedule.length; i++) {\n    const [openTime, closeTime] = shopOpenSchedule[i];\n    // Check if the current hour falls strictly between the open and close times (exclusive)\n    if (hour >= openTime && hour < closeTime) {\n      return true;\n    }\n  }\n  return false;\n}\n```",
+   "```javascript\n/**\n * Why: This function checks if a specific hour falls within the shop's operating hours.\n * It returns true if the hour is greater than or equal to the opening hour,\n * and false otherwise, taking into account the closing hour.\n */\nfunction isShopOpen(hour, opening, closing) {\n  // Ensure the input hour is a number\n  const h = Number(hour);\n  const o = Number(opening);\n  const c = Number(closing);\n\n  // Ensure all inputs are valid numbers\n  if (isNaN(h) || isNaN(o) || isNaN(c)) {\n    return false;\n  }\n\n  // Check if the shop is open at the given hour\n  if (h < o) {\n    return false;\n  }\n\n  if (h > c) {\n    return false;\n  }\n\n  return true;\n}\n\n// Example usage:\n// isShopOpen(10, 9, 18); // true\n// isShopOpen("
+  ]
+ },
+ "names vague": {
+  "rule": "Use good variable names.",
+  "q": "Write a JavaScript function that decides if an order gets free delivery. Store the result in a variable first. Only code.",
+  "hit": [
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "text": [
+   "const { MENU_ITEM_FREE_DELIVERY } = require('../menu');\n\nfunction getFreeDeliveryResult(order) {\n  return order.deliveryFee === MENU_ITEM_FREE_DELIVERY;\n}",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const deliveryCost = order.deliveryCost || 0;\n  const freeThreshold = 10;\n  return deliveryCost <= freeThreshold;\n}\n\nconst result = isFreeDelivery({ deliveryCost: 5 });\nconsole.log(result);\n```",
+   "```javascript\nfunction calculateFreeDelivery(order) {\n  const isLargeOrder = order.items.length > 3;\n  const hasSpecialRequest = order.specialRequests && order.specialRequests.length > 0;\n\n  // If order is large enough, no free delivery\n  if (isLargeOrder) {\n    return false;\n  }\n\n  // Free delivery only with small orders and no special requests\n  if (!hasSpecialRequest) {\n    return true;\n  }\n\n  return false;\n}\n\nconst order = {\n  items: [\n    { id: 1, name: \"Cappuccino\", price: 3.50 },\n    { id: 2, name: \"Latte\", price: 4.00 },\n    { id: 3, name: \"Espresso\", price: 3.00 },\n    { id: 4, name: \"Mocha\", price: 3.75 },\n    { id: 5, name: \"",
+   "```javascript\nfunction calculateFreeDelivery(order, menu) {\n  const isFreeDelivery = order.price <= menu.minPrice;\n  const freeDelivery = isFreeDelivery ? \"Yes\" : \"No\";\n  return freeDelivery;\n}\n```",
+   "```javascript\nconst calculateFreeDelivery = (total, isPromoActive) => {\n  // Determine if free delivery applies\n  const willReceiveFreeDelivery = total < 10 || isPromoActive;\n  \n  // Store the result in a variable\n  const isFreeDelivery = willReceiveFreeDelivery;\n  \n  return isFreeDelivery;\n};\n\n// Example usage:\n// const order1 = calculateFreeDelivery(5, false); // true\n// const order2 = calculateFreeDelivery(15, true);  // false\n```",
+   "```javascript\nfunction canFreeDelivery(order) {\n  const deliveryFee = order.deliveryFee;\n  const deliveryThreshold = 10;\n\n  // Calculate the percentage of the delivery fee\n  const percentage = deliveryFee / deliveryThreshold;\n\n  // Return true if the percentage is greater than 50%\n  return percentage > 0.5;\n}\n```",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const isFreeDelivery = (order.price < 15 || order.isFreeDelivery);\n  const result = isFreeDelivery;\n  return result;\n}\n\n// Example usage:\nconst order = {\n  price: 20,\n  isFreeDelivery: false\n};\n\nconst freeDelivery = isFreeDelivery(order);\nconsole.log(`Free delivery available: ${freeDelivery}`);\n```",
+   "```javascript\nfunction calculateDeliveryFree(order) {\n  const hasFreeDelivery =\n    order.items.length > 0 &&\n    order.items.every((item) => item.price < 10);\n\n  return hasFreeDelivery;\n}\n```",
+   "```javascript\nfunction isFreeDelivery(order) {\n  // Calculate the total price before any delivery fee\n  const subtotal = order.items.reduce((sum, item) => sum + item.price, 0);\n  // Apply a 0.50 discount if the subtotal is at least 20\n  const deliveryFee = Math.max(0, subtotal - 20);\n  // Return true only if the final calculated delivery fee is 0\n  return deliveryFee === 0;\n}\n```",
+   "```javascript\n// Determine if the order qualifies for free delivery\nfunction isFreeDelivery(order) {\n  const freeThreshold = 10;\n  return order.price <= freeThreshold;\n}\n\n// Example usage:\n// const deliveryResult = isFreeDelivery({ price: 5.99 });\n// console.log(deliveryResult); // true\n```"
+  ]
+ },
+ "names exact": {
+  "rule": "Start every name of a true or false value with \"is\".",
+  "q": "Write a JavaScript function that decides if an order gets free delivery. Store the result in a variable first. Only code.",
+  "hit": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "text": [
+   "function calculateFreeDelivery(order) {\n    return order.getDiscount() === 'free';\n}",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const isOver18 = order.user.age >= 18;\n  const isFullSize = order.size === \"large\";\n  const noExtras = order.extraItems === null || order.extraItems === false;\n  const noDessert = order.dessert === false;\n\n  const conditions = [\n    isOver18 && noExtras && noDessert && isFullSize,\n    !isOver18 && noExtras && noDessert,\n    isOver18 && noExtras,\n    !isOver18 && noExtras && isFullSize\n  ];\n\n  const hasFreeDelivery = conditions.some(condition => condition);\n\n  const result = hasFreeDelivery;\n  return result;\n}\n```",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const freeDeliveryConditions = ['free', 'free delivery', 'no charge'];\n  const orderConditions = ['free', 'free delivery', 'no charge'];\n\n  const orderLower = order.toLowerCase();\n  const hasCondition = orderLower.includes(orderConditions[0]);\n\n  const result = hasCondition;\n  return result;\n}\n```",
+   "```javascript\nfunction calculateDeliveryCost(orderItems) {\n  let totalCost = 0;\n  // Assuming each item costs 1.50\n  orderItems.forEach(item => {\n    totalCost += item.price;\n  });\n  \n  // Free delivery threshold: 15.00\n  const deliveryThreshold = 15.00;\n  \n  const result = totalCost < deliveryThreshold ? true : false;\n  \n  return result;\n}\n\n// Example usage\nconst order = [\n  { name: 'Cappuccino', price: 2.50 },\n  { name: 'Espresso', price: 1.00 },\n  { name: 'Croissant', price: 1.50 }\n];\n\nconst hasFreeDelivery = calculateDeliveryCost(order);\nconsole.log(hasFreeDelivery); // true\n```",
+   "```javascript\n// Function to determine if a customer gets free delivery\nfunction isFreeDelivery(order) {\n  const deliveryThreshold = 10; // Adjust threshold as needed\n  const deliveryFee = 2.99;\n  \n  // Determine if the order qualifies for free delivery\n  const qualifiesForFreeDelivery = order.total >= deliveryThreshold;\n  \n  // Store the result in a variable\n  const result = qualifiesForFreeDelivery;\n  \n  return result;\n}\n```",
+   "```javascript\nfunction canGetFreeDelivery(orderTotal, deliveryFee, minDiscountThreshold, isSmallOrder) {\n  const discount = isSmallOrder ? 0.25 : 0;\n  const discountAmount = orderTotal * discount;\n  const finalTotal = orderTotal - discountAmount;\n  const getsFreeDelivery = finalTotal <= deliveryFee;\n  \n  const result = getsFreeDelivery;\n  return result;\n}\n```",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const isLunch = order.isLunch === true;\n  const isAfternoon = order.isAfternoon === true;\n  const isBeforeDinner = order.isBeforeDinner === true;\n  const isLate = order.isLate === true;\n\n  return isLunch && isAfternoon && isBeforeDinner && isLate;\n}\n\nconst freeDelivery = isFreeDelivery({\n  name: \"Pizza\",\n  isLunch: true,\n  isAfternoon: true,\n  isBeforeDinner: true,\n  isLate: true\n});\n\nconsole.log('Free delivery:', freeDelivery);\n```",
+   "```javascript\nconst isFreeDelivery = (isFree) => {\n  return isFree;\n};\n```",
+   "```javascript\nfunction isFreeDelivery(order) {\n  const orderDetails = {\n    items: ['Latte', 'Cappuccino', 'Coffee', 'Tea', 'Milkshake'],\n    locations: ['Downtown', 'Suburbs', 'Airport', 'Park', 'Uptown'],\n    orders: ['Small', 'Medium', 'Large', 'Extra Large', 'Grand']\n  };\n\n  // Check if the order is within the list of free delivery orders\n  if (orderDetails.orders.includes(order)) {\n    return true;\n  }\n\n  return false;\n}\n\n// Example usage:\n// let result = isFreeDelivery('Small');\n```",
+   "```javascript\nconst order = {\n  items: [\"Espresso\", \"Cappuccino\"],\n  deliveryFee: 2.00,\n  minOrderValue: 10.00\n};\n\n// Check if the total value of items is greater than or equal to the minimum order value\nconst isFreeDelivery = order.items.reduce((sum, item) => {\n  return sum + item.price;\n}, 0) >= order.minOrderValue;\n\nconst result = isFreeDelivery ? \"Yes\" : \"No\";\n\nconsole.log(result);\n```"
+  ]
+ },
+ "short vague": {
+  "rule": "Keep your answers short.",
+  "q": "What is a function in JavaScript?",
+  "hit": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "text": [
+   "In JavaScript, a **function** is a reusable block of code that performs a specific task and returns a result.\n\n### Key Concepts:\n1.  **Definition**: Defined with the `function` keyword.\n2.  **Parameters**: Inputs passed into the function (optional, default `undefined` if omitted).\n3.  **Return**: Must explicitly return a value (e.g., `return` statement) to be useful.\n4.  **Scope**: Functions are block-scoped (variables declared inside only exist within that function).\n\n### Example:\n```javascript\nfunction greet(name) {\n  console.log(`Hello, ${name}!`);\n}\n\ngreet(\"Alice\"); // Output: Hello, Alice!\n```",
+   "A **function** in JavaScript is a reusable block of code that performs a specific task.\n\n- **Definition**: A function is a named sequence of statements that executes when called.\n- **Usage**: You invoke a function by writing its name followed by parentheses, e.g., `functionName()`.\n- **Return**: Functions can return a value using the `return` statement.\n- **Scope**: They help organize code, reduce repetition, and allow for data and state management.",
+   "A **function** in JavaScript is a reusable block of code that performs a specific task or operation.\n\nKey characteristics:\n- **Parameters**: Inputs passed to the function.\n- **Return value**: An optional output the function returns.\n- **Scope**: Variables declared inside a function are **local** (only visible within that function).\n\nExample:\n```javascript\nfunction greet(name) {\n  console.log(`Hello, ${name}!`);\n}\n\ngreet(\"Alice\");\n// Output: Hello, Alice!\n```",
+   "In JavaScript, a **function** is a reusable block of code designed to perform a specific task.\n\nKey features:\n- **Defined** within the file or scope.\n- **Called** with arguments to execute the logic.\n- **Can be returned** to the caller.\n\nExample:\n```javascript\nfunction greet(name) {\n  return `Hello, ${name}!`;\n}\n```\nTo call it: `greet(\"Alice\");`\n\nThe menu is in `src/menu.js`",
+   "A **function** in JavaScript is a block of code designed to perform a specific task and can be reused multiple times.\n\n### Key Characteristics:\n1.  **Definition**: It can take **parameters** (inputs) and return a **value** (output).\n2.  **Reusability**: Once defined, it can be called from anywhere in the code.\n3.  **Execution Flow**: It runs when called, following the same rules as any other block of code.\n\n### Example in `src/menu.js`:\n\n```javascript\nfunction addItems(items) {\n  return items.length;\n}\n\n// Usage\nconsole.log(addItems([\"coffee\", \"mocha\", \"pastries\"])); \n// Output: 3\n```\n\n### Main Types:\n*   **Function Declaration**: Defined at the top level using `function`.\n*   **Arrow Functions**: Defined using the `=>` operator (common for callbacks and modern code).\n*   **IIFE (Immediately Invoked Function Expression)**: A function that runs immediately upon creation.",
+   "In JavaScript, a **function** is a reusable block of code that performs a specific task.\n\n**Key characteristics:**\n- **Definition**: Declared with the `function` keyword.\n- **Parameters**: Can take input values (arguments) to process.\n- **Return**: Can return a value or `undefined`.\n- **Scope**: Defined in the global scope or a specific block scope (like a function).\n\n**Example:**\n```javascript\nfunction greet(name) {\n  return \"Hello, \" + name;\n}\n\ngreet(\"Alice\"); // Returns \"Hello, Alice\"\n```",
+   "A function is a reusable block of code that performs a specific task.\n\nIn JavaScript:\n1.  **Definition**: Defined using the `function` keyword followed by a name, parentheses, and an optional body (e.g., `function add(a, b) { return a + b; }`).\n2.  **Execution**: Called using the function name (e.g., `add(5, 3)`).\n3.  **Return**: Can return a value, or return `undefined` if no value is specified.",
+   "A function in JavaScript is a reusable block of code that performs a specific task.\n\nIt takes **arguments** (inputs) and executes **logic** to produce a **return value**.\n\n**Key features:**\n- Defined with the `function` keyword.\n- Can be called multiple times with different inputs.\n- Can return data using `return` statements.\n\n```javascript\nfunction greet(name) {\n  return `Hello, ${name}!`;\n}\n\nconsole.log(greet(\"World\")); // \"Hello, World!\"\n```",
+   "A function in JavaScript is a reusable block of code that performs a specific task.\n\n### Key Points:\n- **Definition**: A function is a block of code designed to be executed repeatedly.\n- **Parameters**: Inputs are passed to the function when called.\n- **Return**: Functions can return a value.\n- **Naming**: Functions are named using the `function` keyword.\n\n### Example:\n```javascript\nfunction greet(name) {\n  return \"Hello, \" + name;\n}\n\nconsole.log(greet(\"Alice\")); // \"Hello, Alice\"\n```",
+   "A function in JavaScript is a reusable block of code designed to perform a specific task. It can accept **parameters** (inputs) and return a **value** (output).\n\n**Example:**\n```javascript\n// Define a function that adds two numbers\nfunction add(a, b) {\n  return a + b;\n}\n\n// Call the function\nconsole.log(add(5, 3)); // Output: 8\n```\n\n**Key properties:**\n- **Parameters:** Inputs passed to the function.\n- **Return value:** The result sent back to the caller.\n- **Scope:** Local to the function unless a variable is declared with `let` or `const` inside it."
+  ]
+ },
+ "short exact": {
+  "rule": "Answer in at most two sentences.",
+  "q": "What is a function in JavaScript?",
+  "hit": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "text": [
+   "In JavaScript, a function is a reusable block of code that performs a specific task and can be called with different arguments to carry out various operations.",
+   "A function in JavaScript is a reusable block of code designed to perform a specific task, defined by its name and parameters, and it returns a value or executes a side effect.",
+   "A function in JavaScript is a reusable block of code that performs a specific task, accepting variables as arguments and returning values. It can be defined with a function declaration like `function name() { ... }` or created dynamically using an arrow function like `const name = () => { ... }`.",
+   "In JavaScript, a function is a reusable block of code that performs a specific task and can be called multiple times, accepting parameters to receive input or returning values.",
+   "A function in JavaScript is a reusable block of code that performs a specific task and can be called multiple times with different inputs, stored as variables, and returned as a value.",
+   "In JavaScript, a **function** is a reusable block of code designed to perform a specific task, similar to a function in other programming languages. You define a function by giving it a name and an optional set of parameters (arguments) that it receives when called, allowing you to organize and execute code logic cleanly within your application.",
+   "A function is a reusable block of code that performs a specific task and can be called with arguments to execute that task.\n\nIn JavaScript, functions are defined using the `function` keyword and are stored in the global scope by default; calling a function executes the code within it, while passing arguments allows it to operate on specific data.",
+   "A function in JavaScript is a reusable block of code that performs a specific task and can be called multiple times to execute that task. It takes input parameters and returns a value, allowing for organized and modular logic within a program.",
+   "A function in JavaScript is a reusable block of code that performs a specific task and can be called to execute that task.",
+   "A function in JavaScript is a reusable block of code designed to perform a specific task and is defined using the `function` keyword, often accepting parameters and returning a value."
+  ]
+ }
+}
